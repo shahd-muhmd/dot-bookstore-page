@@ -1,5 +1,5 @@
 # Dot Bookstore: Website Overhaul Proposal
-Author: Shahd Mohamed · Group <3> · 31 December 2026
+Author: Shahd Mohamed · Group 3 · 31 December 2026
 
 ## 1. Today’s site
 The old site is a set of hand-edited pages. The book list is out of date, it is slow on phones, and customers cannot order or ask to be notified.
@@ -21,7 +21,7 @@ Three problems from my audit of my live page:
 
 ## 3. Goals
 - Lighthouse Performance 90+ on Mobile, with Largest Contentful Paint under 2.5 s.
-- Accessibility 95+, with alt text on every book cover.
+- Lighthouse Accessibility 95+ and SEO 95+ on Mobile, with alt text on every book cover.
 - A customer can find a book by title in under 10 seconds on a phone.
 
 ## 4. Proposed site
